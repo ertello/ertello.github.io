@@ -89,7 +89,7 @@ cv:
             - "National System of Researchers (SECIHTI)"
         start_date: 2023
         end_date: 2027
-        awarder: National System of Researchers (SECIHTI)
+        awarder: National System of Researchers (SECIHTI), 2022-2027
         url: https://secihti.mx/snii/
 
       - title: Member of the National System of Researchers, SNII Level II
@@ -97,7 +97,7 @@ cv:
               - "National System of Researchers (SECIHTI)"
         start_date: 2019
         end_date: 2022
-        awarder: National System of Researchers (SECIHTI)
+        awarder: National System of Researchers (SECIHTI), 2019-2022
         url: https://secihti.mx/snii/
 
       - title: Member of the National System of Researchers, SNII Level I
@@ -105,14 +105,14 @@ cv:
             - "National System of Researchers (SECIHTI)"
         start_date: 2016
         end_date: 2018
-        awarder: National System of Researchers (SECIHTI)
+        awarder: National System of Researchers (SECIHTI), 2016-2018
         url: https://secihti.mx/snii/
 
       - title: Member of the National System of Researchers, SNII Level I
         authors:
-            - "National System of Researchers (SECIHTI), 2009-2013"
+            - "National System of Researchers (SECIHTI)"
         start_date: 2009
         end_date: 2013
-        awarder: National System of Researchers (SECIHTI)
+        awarder: National System of Researchers (SECIHTI), 2009-2013 
         url: https://secihti.mx/snii/
         
