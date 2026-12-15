@@ -14,6 +14,11 @@ nav_order: 4
 
 <OL>
     <LI>
+        <I>Hybrid Quantum-Classical Deep Learning Models for Time Series Forecasting</I>, by Sandra Leticia Juárez Osorio, Cinvestav Unidad Guadalajara, co-advisor Dr. Andrés Méndez Vázquez.<BR>
+        Defended on May 13, 2014.<BR>
+        <A HREF="/assets/theses/PhDThesis-SandraJuarez2026.pdf" Target="_blank"><IMG src="/assets/img/pdf.jpg" height=21 width=21 border=0></A>
+    </LI>
+    <LI>
         <I>Advanced algorithms for the Cyclic Bandwidth Sum Problem in Graphs</I>, by María Valentina Narváez Terán, Cinvestav Unidad Tamaulipas.<BR>
         Defended on December 14, 2021.<BR>
         <A HREF="/assets/theses/PhDThesis-ValentinaNarvaez2021.pdf" Target="_blank"><IMG src="/assets/img/pdf.jpg" height=21 width=21 border=0></A>
@@ -64,7 +69,7 @@ nav_order: 4
         <A HREF="/assets/theses/MScThesis-LuisRamirez2012.pdf" Target="_blank"><IMG src="/assets/img/pdf.jpg" height=21 width=21 border=0></A>
     </LI>
     <LI>
-        <I>Metaheurísticas para la resolución del problema de máxima parsimonia</I></A>, by Karla Esmeralda Vázquez Ortiz, Cinvestav Unidad Tamaulipas.<BR>
+        <I>Metaheurísticas para la resolución del problema de máxima parsimonia</I>, by Karla Esmeralda Vázquez Ortiz, Cinvestav Unidad Tamaulipas.<BR>
         Defended on December 14, 2011.<BR>
         <A HREF="/assets/theses/MScThesis-KarlaVazquez2011.pdf" Target="_blank"><IMG src="/assets/img/pdf.jpg" height=21 width=21 border=0></A>
     </LI>
