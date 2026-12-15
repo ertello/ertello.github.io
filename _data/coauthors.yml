@@ -1,5 +1,5 @@
 "hao":
-  - firstname: ["Jin Kao", "J.K.", "J. K."]
+  - firstname: ["Jin-Kao","Jin Kao", "J.K.", "J. K."]
     url: https://leria-info.univ-angers.fr/~jinkao.hao/
 
 "duarte":
@@ -28,3 +28,7 @@
 "crawford":
   - firstname: ["Broderick", "B."]
     url: https://sciprofiles.com/profile/472282
+
+"mendez-vazquez":
+  - firstname: ["Andres", "A."]
+    url: https://scholar.google.com/citations?user=NMeiDa0AAAAJ&hl=en
