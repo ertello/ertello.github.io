@@ -15,7 +15,7 @@ nav_order: 4
 <OL>
     <LI>
         <I>Hybrid Quantum-Classical Deep Learning Models for Time Series Forecasting</I>, by Sandra Leticia Juárez Osorio, Cinvestav Unidad Guadalajara, co-advisor Dr. Andrés Méndez Vázquez.<BR>
-        Defended on May 13, 2014.<BR>
+        Defended on December 10, 2026.<BR>
         <A HREF="/assets/theses/PhDThesis-SandraJuarez2026.pdf" Target="_blank"><IMG src="/assets/img/pdf.jpg" height=21 width=21 border=0></A>
     </LI>
     <LI>
